@@ -1,0 +1,4 @@
+@model SeatSelectionViewModel
+<div class="card shadow-sm border-0"><div class="card-body"><h2 class="h5">Your selection</h2>
+@if(Model.SelectedSeats.Count==0){<p class="text-secondary">Choose seats to see your total.</p>}else{<p>@foreach(var seat in Model.SelectedSeats){<span class="badge text-bg-success me-1">@seat</span>}</p><div class="d-flex justify-content-between mb-3"><span>Total</span><strong>@Model.TotalAmount.ToInrFormat()</strong></div><a asp-controller="Booking" asp-action="Checkout" class="btn btn-primary w-100">Continue to checkout</a>}
+</div></div>

@@ -1,0 +1,5 @@
+@model SeatSelectionViewModel
+@{ ViewData["Title"]="Choose seats"; }
+<div class="mb-3"><a asp-controller="Home" asp-action="Index" class="text-decoration-none">← All movies</a></div>
+@if(TempData["Error"] is string error){<div class="alert alert-warning">@error</div>}
+<div class="row g-4"><div class="col-lg-8"><h1 class="h3">@Model.Movie.Title</h1><p class="text-secondary">@Model.Movie.ShowTime · @Model.Movie.ScreenName · @Model.Movie.TicketPrice.ToInrFormat() per seat</p><div class="card border-0 shadow-sm p-4"><partial name="_SeatMap" model="Model"/></div></div><div class="col-lg-4"><partial name="_BookingSummary" model="Model"/><p class="text-secondary small mt-3">Choose up to 6 seats.</p></div></div>

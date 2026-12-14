@@ -1,0 +1,141 @@
+[
+  {
+    "Id": 1,
+    "Title": "Violent Night 2",
+    "Genre": "Action",
+    "ShowTime": "Dec 4, 2026",
+    "ScreenName": "Screen 4",
+    "TicketPrice": 260.0,
+    "PosterUrl": "https://image.tmdb.org/t/p/w500/kcxPrk4VXcz6LSUCL11YbrIWJS5.jpg",
+    "Rows": 5,
+    "Columns": 8,
+    "BookedSeats": [
+      "A1",
+      "A2",
+      "B4",
+      "C3",
+      "D7"
+    ]
+  },
+  {
+    "Id": 2,
+    "Title": "Avengers: Doomsday",
+    "Genre": "Action",
+    "ShowTime": "Dec 18, 2026",
+    "ScreenName": "Screen 1",
+    "TicketPrice": 320.0,
+    "PosterUrl": "/images/Avengers_Doomsday_poster.jpg",
+    "Rows": 5,
+    "Columns": 8,
+    "BookedSeats": [
+      "A1",
+      "A2",
+      "B4",
+      "C3",
+      "D7"
+    ]
+  },
+  {
+    "Id": 3,
+    "Title": "Dune: Part Three",
+    "Genre": "SciFi",
+    "ShowTime": "Dec 18, 2026",
+    "ScreenName": "Screen 2",
+    "TicketPrice": 300.0,
+    "PosterUrl": "https://cdn.shazoo.ru/857785_CpRlr8s_hdkfqkzxgaaol1l.jpg",
+    "Rows": 5,
+    "Columns": 8,
+    "BookedSeats": [
+      "A4",
+      "B5",
+      "B6",
+      "C2",
+      "E8"
+    ]
+  },
+  {
+    "Id": 4,
+    "Title": "Ray Gunn",
+    "Genre": "SciFi",
+    "ShowTime": "Dec 4, 2026",
+    "ScreenName": "Screen 3",
+    "TicketPrice": 260.0,
+    "PosterUrl": "https://image.tmdb.org/t/p/w1280/qXexEAo999wlEp5rMsFnVSRaTSM.jpg",
+    "Rows": 5,
+    "Columns": 8,
+    "BookedSeats": [
+      "A3",
+      "C5",
+      "D4",
+      "E2"
+    ]
+  },
+  {
+    "Id": 5,
+    "Title": "King",
+    "Genre": "Action",
+    "ShowTime": "Dec 24, 2026",
+    "ScreenName": "Screen 1",
+    "TicketPrice": 280.0,
+    "PosterUrl": "https://prodcdn.ozonecinema.com/Images/Landscape/ST00004126.jpg",
+    "Rows": 5,
+    "Columns": 8,
+    "BookedSeats": [
+      "A1",
+      "B4",
+      "C3",
+      "D7"
+    ]
+  },
+  {
+    "Id": 6,
+    "Title": "Artificial",
+    "Genre": "Drama",
+    "ShowTime": "Dec 25, 2026",
+    "ScreenName": "Screen 2",
+    "TicketPrice": 240.0,
+    "PosterUrl": "https://m.media-amazon.com/images/M/MV5BN2U2MGRkMzAtZGYwMC00MzM4LThiMzQtNWEyZTcxNTJhNDA2XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+    "Rows": 5,
+    "Columns": 8,
+    "BookedSeats": [
+      "A4",
+      "B5",
+      "C2",
+      "E8"
+    ]
+  },
+  {
+    "Id": 7,
+    "Title": "Look Back",
+    "Genre": "Drama",
+    "ShowTime": "Dec 30, 2026",
+    "ScreenName": "Screen 4",
+    "TicketPrice": 220.0,
+    "PosterUrl": "https://m.media-amazon.com/images/M/MV5BOWU3NjIzNzAtOGI2ZC00ZjIxLWJkM2MtMTZiMGE0NjI1NGNjXkEyXkFqcGc%40._V1_.jpg",
+    "Rows": 5,
+    "Columns": 8,
+    "BookedSeats": [
+      "A1",
+      "C3",
+      "D5",
+      "E8"
+    ]
+  },
+  {
+    "Id": 8,
+    "Title": "The Man with the Bag",
+    "Genre": "Comedy",
+    "ShowTime": "Dec 2, 2026",
+    "ScreenName": "Screen 1",
+    "TicketPrice": 240.0,
+    "PosterUrl": "https://yourchristmascountdown.com/uploads/news-og-image/sm/man-with-the-bag-poster.webp",
+    "Rows": 5,
+    "Columns": 8,
+    "BookedSeats": [
+      "A2",
+      "B3",
+      "C6",
+      "D4"
+    ]
+  }
+]

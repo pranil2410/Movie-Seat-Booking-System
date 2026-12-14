@@ -1,0 +1,10 @@
+@model CheckoutViewModel
+@{ ViewData["Title"]="Checkout"; }
+<h1 class="h3 mb-4">Complete your booking</h1>
+<div class="row g-4"><div class="col-lg-7"><div class="card border-0 shadow-sm"><div class="card-body p-4"><form asp-action="ConfirmBooking" method="post"><input asp-for="MovieId" type="hidden"/><div asp-validation-summary="ModelOnly" class="text-danger"></div>
+<div class="mb-3"><label asp-for="CustomerName" class="form-label">Full name</label><input asp-for="CustomerName" class="form-control" autocomplete="name"/><span asp-validation-for="CustomerName" class="text-danger"></span></div>
+<div class="mb-3"><label asp-for="CustomerEmail" class="form-label">Email</label><input asp-for="CustomerEmail" class="form-control" autocomplete="email"/><span asp-validation-for="CustomerEmail" class="text-danger"></span></div>
+<div class="mb-4"><label asp-for="CustomerPhone" class="form-label">Phone</label><input asp-for="CustomerPhone" class="form-control" autocomplete="tel"/><span asp-validation-for="CustomerPhone" class="text-danger"></span></div>
+<button class="btn btn-primary">Confirm and book</button> <a asp-action="SelectSeats" asp-route-id="@Model.MovieId" class="btn btn-outline-secondary">Back to seats</a></form></div></div></div>
+<div class="col-lg-5"><div class="card border-0 shadow-sm"><div class="card-body"><h2 class="h5">Booking summary</h2><p class="mb-1 fw-semibold">@Model.MovieTitle</p><p class="text-secondary">@Model.ShowTime</p><p>Seats: @string.Join(", ", Model.SelectedSeats)</p><hr/><div class="d-flex justify-content-between"><span>Total</span><strong>@Model.TotalAmount.ToInrFormat()</strong></div></div></div></div></div>
+@section Scripts { <partial name="_ValidationScriptsPartial"/> }
